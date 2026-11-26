@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tagträumer – Freie Bühne Basel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Inter&display=swap" rel="stylesheet">
+  <style>
+    :root { --gold: #D4AF37; }
+    body { font-family: 'Inter', sans-serif; margin:0; color:#111; background:#fff; line-height:1.6; }
+    header { background:#000; color:#fff; padding:12px 16px; }
+    header a { color:#fff; text-decoration:none; }
+    header a:hover { text-decoration:underline; }
+    h1, h2 { font-family:'Cinzel Decorative', cursive; color: var(--gold); margin: 1.2rem auto 0.6rem; text-align:center; }
+    main { max-width: 900px; padding: 1.5rem; margin: 0 auto; }
+    p { margin: 0.5rem 0; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 30px;
+      max-width: 1000px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .gallery img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      display:block;
+    }
+    a.name { color:#111; text-decoration:none; border-bottom: 1px solid rgba(212,175,55,0.35); }
+    a.name:hover { color: var(--gold); border-bottom-color: var(--gold); }
+    footer { text-align:center; color:#666; padding:28px 16px; }
+/* Lightbox */
+    .lightbox-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+    }
+    .lightbox-overlay.open { display:flex; }
+    .lightbox-overlay img {
+      max-width:90vw;
+      max-height:90vh;
+      border-radius:8px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.6);
+    }
+    .lightbox-close{
+      position:fixed;
+      top:20px;
+      right:30px;
+      font-size:2rem;
+      color:white;
+      cursor:pointer;
+    }
+
+
+.gallery figure{margin:0}
+.gallery figcaption{
+font-size:.72rem;
+color:#777;
+font-style:italic;
+text-align:center;
+margin-top:.35rem;
+}
+
+
+    .gallery img.full-image {
+      aspect-ratio: auto;
+      height: auto;
+      object-fit: contain;
+      background: #fff;
+    }
+
+</style>
+</head>
+<body>
+  <header>
+    <a href="index.html">← Zurück zur Startseite</a>
+  </header>
+
+  <main>
+    <h1>TAGTRÄUMER</h1>
+
+    <p>2026 präsentierte die Freie Bühne Basel das Stück «Tagträumer» von William Mastrosimone an zwei Wochenenden im Theater Bau 3 in Basel sowie an einem Wochenende in der Brotfabrik Berlin.</p>
+    <p>«Tagträumer» ist ein intensives Zwei-Personen-Stück über Einsamkeit, Sehnsucht und die verzweifelte Suche nach Verbindung. Im Mittelpunkt stehen Rose, eine verträumte junge Frau, die sich vor der harten Realität in ihre Fantasiewelt flüchtet, und Cliff, ein vom Leben gezeichneter Trucker, der eher mit Tatsachen als mit Träumen umzugehen weiss.</p>
+    <p>Während Rose von toten Kranichen, blutroten Sonnenuntergängen und perfekten Liebesgeschichten erzählt, versucht Cliff, sie mit der Realität in Einklang zu bringen – und scheitert grandios. Daraus entstehen unterhaltsame und humorvolle Missverständnisse.</p>
+    <p>Trotz seiner existenziellen Tiefe bietet das Stück auch humorvolle und zärtliche Momente, die das Theatererlebnis ausbalancieren.</p>
+
+    <h2>Besetzung</h2>
+    <p><strong>Rose:</strong> <a class="name" href="https://www.instagram.com/jasmin_wenger_actress/" target="_blank">Jasmin Wenger</a></p>
+    <p><strong>Cliff:</strong> <a class="name" href="https://www.instagram.com/bennizimber/" target="_blank">Benjamin Zimber</a></p>
+
+    <h2>Team</h2>
+    <p><strong>Regie:</strong> <a class="name" href="https://www.instagram.com/katijaballi/" target="_blank">Katija Balli</a></p>
+    <p><strong>Produktionsleitung:</strong> <a class="name" href="https://www.instagram.com/carolin.pfaeffli.actress/" target="_blank">Carolin Pfäffli</a></p>
+    <p><strong>Produktionsassistenz:</strong> <a class="name" href="https://www.instagram.com/bennizimber/" target="_blank">Benjamin Zimber</a> und <a class="name" href="https://www.instagram.com/anjaschlegel_/" target="_blank">Anja Schlegel</a></p>
+
+    <!--
+      Galerie: Sobald die Bilder vorhanden sind, lade sie in den Ordner
+      bilder/tagtraeumer/ hoch. Erwartete Dateinamen:
+      tagtraeumer1.jpg bis tagtraeumer6.jpg
+      Fehlende Bilder werden automatisch ausgeblendet.
+    -->
+
+    <div class="gallery">
+      <figure>
+        <img src="bilder/tagtraeumer/tagtraeumer1.jpg" data-full="bilder/tagtraeumer/tagtraeumer1.jpg" class="lightbox-thumb" alt="Tagträumer – Bild 1">
+        <figcaption>Foto: wird ergänzt</figcaption>
+      </figure>
+      <figure>
+        <img src="bilder/tagtraeumer/tagtraeumer2.jpg" data-full="bilder/tagtraeumer/tagtraeumer2.jpg" class="lightbox-thumb" alt="Tagträumer – Bild 2">
+        <figcaption>Foto: wird ergänzt</figcaption>
+      </figure>
+      <figure>
+        <img src="bilder/tagtraeumer/tagtraeumer3.jpg" data-full="bilder/tagtraeumer/tagtraeumer3.jpg" class="lightbox-thumb" alt="Tagträumer – Bild 3">
+        <figcaption>Foto: wird ergänzt</figcaption>
+      </figure>
+      <figure>
+        <img src="bilder/tagtraeumer/tagtraeumer4.jpg" data-full="bilder/tagtraeumer/tagtraeumer4.jpg" class="lightbox-thumb" alt="Tagträumer – Bild 4">
+        <figcaption>Foto: wird ergänzt</figcaption>
+      </figure>
+      <figure>
+        <img src="bilder/tagtraeumer/tagtraeumer5.jpg" data-full="bilder/tagtraeumer/tagtraeumer5.jpg" class="lightbox-thumb" alt="Tagträumer – Bild 5">
+        <figcaption>Foto: wird ergänzt</figcaption>
+      </figure>
+      <figure>
+        <img src="bilder/tagtraeumer/tagtraeumer6.jpg" data-full="bilder/tagtraeumer/tagtraeumer6.jpg" class="lightbox-thumb" alt="Tagträumer – Bild 6">
+        <figcaption>Foto: wird ergänzt</figcaption>
+      </figure>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Freie Bühne Basel
+  </footer>
+
+  <div class="lightbox-overlay" id="lightbox">
+    <span class="lightbox-close" id="lightbox-close">&times;</span>
+    <img id="lightbox-image" src="">
+  </div>
+
+  <script>
+    const thumbs = document.querySelectorAll('.lightbox-thumb');
+
+    thumbs.forEach(img => {
+      img.addEventListener('error', () => {
+        const figure = img.closest('figure');
+        if (figure) figure.style.display = 'none';
+      });
+    });
+    const overlayBox = document.getElementById('lightbox');
+    const overlayImg = document.getElementById('lightbox-image');
+    const overlayClose = document.getElementById('lightbox-close');
+
+    thumbs.forEach(t => {
+      t.addEventListener('click', () => {
+        overlayImg.src = t.dataset.full;
+        overlayBox.classList.add('open');
+      });
+    });
+
+    overlayClose.addEventListener('click', ()=> overlayBox.classList.remove('open'));
+    overlayBox.addEventListener('click', (e)=>{
+      if(e.target === overlayBox){ overlayBox.classList.remove('open'); }
+    });
+    document.addEventListener('keydown', e=>{
+      if(e.key==="Escape"){ overlayBox.classList.remove('open'); }
+    });
+  </script>
+
+</body>
+</html>
